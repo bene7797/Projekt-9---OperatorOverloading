@@ -50,4 +50,7 @@ class Coinstack {
 
     return Coinstack(resultList);
   }
+
+  @override
+  int get hashCode => coins.hashCode;
 }
